@@ -3,7 +3,7 @@
   "description": "A wrapper around PHPUnit using Teamcity service messages to report test progress to Teamcity UI.",
   "type": "library",
   "require": {
-    "phpunit/phpunit": "^8.5"
+    "phpunit/phpunit": "^8.5 || ^12.0"
   },
   "autoload": {
     "psr-4": {
